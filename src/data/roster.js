@@ -162,29 +162,6 @@ New wave punk.
 
 {
   id: 8,
-  name: "PACIFIST",
-  slug: "pacifist",
-  image: "/images/Pacifist-IN.jpg",
-  bio: `
-FFO: Heavy Heart, Fiddlehead, At the Drive-In.
-`,
-  videos: [
-    "https://www.youtube.com/embed/0Pa4qIE_m1g?si=TSL-pmtUm7lGTYDZ",
-    "https://www.youtube.com/embed/6oNZG_n1eRs?si=IP0J9fD4i9Q6ASkq",
-    "https://www.youtube.com/embed/b9M4tEnZF5w?si=R7N2Gd2ZWHj4eCSn",
-  ],
-  socials: {
-    instagram: "https://www.instagram.com/pacifist.india",
-    facebook: "https://www.facebook.com/PacifistIndia",
-    bandcamp: "https://pacifistindia.bandcamp.com/",
-  },
-  pressKit:
-    "https://www.dropbox.com/scl/fo/4jasph9s0s8tsvdeaxg4k/AJh4DrfK6YeHIMhilGNtzSA?rlkey=30kn9kxl76vm5odz19a1kn4ip&st=zc5tuoza&",
-  songkickId: "10149615",
-},
-
-{
-  id: 9,
   name: "SWISS PLEASURE",
   slug: "swiss-pleasure",
   image: "/images/swiss-pleasure.jpg",
